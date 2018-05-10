@@ -2,6 +2,10 @@
 
 Yes. We will never use your data without permission. Your data is stored in a secure location and will be deleted soon after you exit the browser session. 
 
+**Is there a stand-alone version of LocusCompare?**
+
+Yes! You can download an R package called LocusComapreR [here](https://github.com/boxiangliu/locuscomparer). 
+
 **Can I download the GWAS studies hosted by LocusCompare?**
 
 Absolutely! Here is a [link](https://github.com/mikegloudemans/gwas-download) to a script with bash commands to download hundreds of GWAS studies, including all of those hosted on LocusCompare. 
