@@ -19,7 +19,7 @@ _**Note**: you should either choose a published data or upload your own data, bu
 The flanking window size will be extended in both directions. For instance, if you use a reference SNP and 100 Kb, a 200 Kb window around the reference SNP will be plotted. 
 If you use a reference gene, the TSS will be used as the center. 
 
-_**Note**: you should choose only one of the three options. 
+_**Note**: you should choose only one of the three options._
 
 7. Click plot. 
 
