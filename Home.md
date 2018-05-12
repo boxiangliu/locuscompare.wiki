@@ -1,1 +1,1 @@
-Welcome to the locuscompare wiki!
+Colocalization analysis using GWAS and functional datasets (e.g. QTL data) are becoming increasingly popular. We created **LocusCompare** to make colocalization analysis accessible to everyone, even those without any programming experience. Go to the specific sections for more information. 
