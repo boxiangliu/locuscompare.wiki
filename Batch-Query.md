@@ -8,7 +8,7 @@ Batch query allows you to input a set of regions. Within each region, LocusCompa
 
 2. You can also upload your own study by clicking the `Browse` button. You file should have three columns: `trait`, `rsid`, and `pval`. An example file can be downloaded via the `Example file` link above the `Browser` button. 
 
-_**Note: Either choose a published study or upload your own study, but not both.**_
+  _**Note: Either choose a published study or upload your own study, but not both.**_
 
 3. Repeat **Steps 1-2** for study 2. 
 
@@ -19,7 +19,7 @@ _**Note: Either choose a published study or upload your own study, but not both.
     * `SNP`:`flanking window size`.
     * `chr`:`start`-`end`
 
-    _**Note**: because of constraints in file size, a maximum of 25 regions are allowed. If you provide more than 25 regions, the first 25 will be used._
+    _**Note: because of constraints in file size, a maximum of 25 regions are allowed. If you provide more than 25 regions, the first 25 will be used.**_
 
 6. You can also upload a file of regions. Each line of the file should contain one region. Use the same format above to specify each region. 
 
