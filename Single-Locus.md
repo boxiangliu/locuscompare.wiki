@@ -10,9 +10,11 @@ The Single Locus mode allows you to select two studies (e.g. an eQTL and a GWAS 
 3. Repeat **Steps 1-2** for study 2. 
 
 4. Specify a genomic region in one of the three ways. 
+
 * Reference SNP and flanking window size
 * Reference gene and flanking window size
 * Chromosome, start, and end. 
+
 The flanking window size will be extended in both directions. For instance, if you use a reference SNP and 100 Kb, a 200 Kb window around the reference SNP will be plotted. 
 If you use a reference gene, the TSS will be used as the center. 
 
