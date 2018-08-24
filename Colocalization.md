@@ -20,4 +20,4 @@ Follow these to generate a colocalization Manhattan plot.
 
 7. Click on `Plot LocusCompare` to see the LocusCompare plot for the selected gene. 
 
-If you would like to know more about the LocusCompare plots, head on over to the [LocusCompare Plot](https://github.com/boxiangliu/locuscompare/wiki/LocusCompare-Plot) page
+If you would like to know more about the LocusCompare plots, head on over to the [LocusCompare Plot](https://github.com/boxiangliu/locuscompare/wiki/LocusCompare-Plot) page.
