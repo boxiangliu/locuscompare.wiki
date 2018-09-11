@@ -19,7 +19,7 @@ The interactive plot will accept the following types of interactions:
 
 1. Selecting on a data point anywhere on the plotting area will update the LD coloring with respect to the selected variant.
 
-2. Dragging horizontally on the Manhattan plots will zoom in. 
+2. Dragging horizontally on the Manhattan plots and then double-clicking will zoom in. 
 
 3. Double-clicking on the Manhattan plots will zoom out. 
 
