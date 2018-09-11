@@ -14,7 +14,7 @@ Follow these to generate a colocalization Manhattan plot.
 
 4. Click on `Plot colocalization`. 
 
-5. A Manhattan plot will appear to show all genes tested for the selected pair of GWAS and eQTL. This plot is interactive. You can drag horizontally to zoom in, double-click to zoom out, and click on a data point to select a gene. 
+5. A Manhattan plot will appear to show all genes tested for the selected pair of GWAS and eQTL. This plot is interactive. You can drag horizontally and double-click to zoom in, double-click to zoom out, and click on a data point to select a gene. 
 
 6. Click to select a gene. A table below the plot will show basic information about the gene, and its colocalization probability calculated by [eCAVIAR](https://www.ncbi.nlm.nih.gov/pubmed/27866706). As a rule of thumb, eCAVIAR authors recommend colocalization probability > 0.01 as the default cutoff. 
 
