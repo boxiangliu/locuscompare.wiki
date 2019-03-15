@@ -16,7 +16,7 @@ Follow these to generate a colocalization Manhattan plot.
 
 5. A Manhattan plot will appear to show all genes tested for the selected pair of GWAS and eQTL. This plot is interactive. You can drag horizontally and double-click to zoom in, double-click to zoom out, and click on a data point to select a gene. 
 
-6. Click to select a gene. A table below the plot will show basic information about the gene, and its colocalization probability calculated by [eCAVIAR](https://www.ncbi.nlm.nih.gov/pubmed/27866706). As a rule of thumb, eCAVIAR authors recommend colocalization probability > 0.01 as the default cutoff. 
+6. Click to select a gene. A table below the plot will show basic information about the gene, and its colocalization probability calculated by [FINEMAP](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4866522/) and [eCAVIAR](https://www.ncbi.nlm.nih.gov/pubmed/27866706). FINEMAP was used for the fine-mapping step for each association dataset separately, and the resulting posterior probabilities were used to compute a colocalization posterior probability (CLPP) as described in the eCAVIAR method (see the eCAVIAR paper for more details). As a rule of thumb, eCAVIAR authors recommend colocalization probability > 0.01 as the default cutoff. 
 
 7. Click on `Plot LocusCompare` to see the LocusCompare plot for the selected gene. 
 
