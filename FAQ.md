@@ -20,7 +20,7 @@ The server might be experiencing higher traffic than normal. You should wait a f
 
 **How do I cite LocusCompare?**
 
-Boxiang Liu, Mike Gloudemans, Stephen Montgomery (2018) LocusCompare: A Tool to Visualize Pairs of Association 
+Boxiang Liu, Michael J. Gloudemans, Abhiram S. Rao, Erik Ingelsson & Stephen B. Montgomery (2019) Abundant associations with gene expression complicate GWAS follow-up. Nature Genetics. 
 
 **How long does it take to generate a plot?**
 
